@@ -1,20 +1,6 @@
 {
- "updated": "2026-11-29 00:44",
+ "updated": "2026-11-29 08:23",
  "items": [
-  {
-   "title": "2조 규모 정부 ESS 입찰 … 삼성SDI 63% 물량 따내",
-   "source": "매일경제",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYUmpSZjNOYlA1X0RiX25oUUtwbHNxX3U2ci1zQUpubWRTWUtuNzcwVmxtWHVpam9ucGFYWlNFQW5XNzhLSnRqSGw5aHVHNzNtTUtyNEp3?oc=5",
-   "pub": "2026-11-27 17:24",
-   "more": 0
-  },
-  {
-   "title": "AI·반도체 전력 폭증에...대만도 탈원전 정책 폐기",
-   "source": "파이낸셜뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9OZlE2NnlTX3U4NEZJdzgwbmJ2QjFtVkIzTHdQczAtMVZ5TERTTy1TUVgzeWJsVjdMVkN2cnNBUC1CT1N4WGVGb2FnQnQ5MVBLYzlNMTF5LXRqUQ?oc=5",
-   "pub": "2026-11-28 23:26",
-   "more": 0
-  },
   {
    "title": "[12차 전기본 의문점③] 누적된 전력계통 문제 어떻게 해결?",
    "source": "뉴스;트리",
@@ -30,6 +16,20 @@
    "more": 0
   },
   {
+   "title": "NH투자증권, 네팔 벽돌공장 탄소금융 설계...미래 배출권을 설비 재원으로",
+   "source": "데일리팝",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uZjJXLXVrMWtmVktERXg0UDBOZnpmbmdkbU5MVzQwSzAzV3g3ZmhJc2NqZFAyQ280RFVENDlsNFJ1NGRCeEZUT3NLcERocXhiRC1ESG1oMEJMNmxHTVpmYVp3NnY1MGctRFE?oc=5",
+   "pub": "2026-11-27 18:29",
+   "more": 1
+  },
+  {
+   "title": "\"낮에 전기 쓰면 요금 반값\"…한전, 제주서 '탐라는 전기예보' 시행",
+   "source": "파인드비",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9jd1Rra1RFb0tuRFJTbnFraVZiUF94NjQ2NE1sVDRNX2xvREFMTUdkeTF4YVlHcGJydnNSWExiVlBFTzNLU2VFNEpVY0hqd3pCc01yM0xDMmFueVdGMW9jZG5ST2VzZw?oc=5",
+   "pub": "2026-11-27 17:22",
+   "more": 1
+  },
+  {
    "title": "동서발전, ESS 확대로 호남권 전력계통 안정화 추진",
    "source": "국토일보",
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MMG9aR0RKRlI5SW9XZGNneTJfWDlIYmJYbmRNVktzSEQ0V0ZPUG9pNW1QSlVSUGZJMTAzMTYxeVkwSGg3Y0JHVVdzNlgxczRsZUVxWmxEYm1PVjBaSTJFTm9BNnU?oc=5",
@@ -37,11 +37,18 @@
    "more": 0
   },
   {
-   "title": "한전, 낮 시간대 전기요금 50% 인하 ‘탐라는 전기예보’ 시행",
-   "source": "ebiznews",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xa0tpdGtuMHpWc2RTMTRsY0F0WlNxd2xUeVJtb29rWFJsM3JmT3dNSmZXblUzRHI1N3ljbVIxdlhKTmdnRzNUU1FzLThHZ2tmTjg4XzdIWHRMRzlJWWt5czhLbTRad01CU09r?oc=5",
-   "pub": "2026-11-27 15:28",
-   "more": 1
+   "title": "[집중점검③] 개발 끝났지만...규제와 가격에 가로막힌 '도심 태양광'",
+   "source": "뉴스;트리",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9EX0Z4dXBHOGpUSXYxN1RCU3JOc3N1YnJkM05zSUx1S2ZGYmlFMlh6cWZqaDZsdU5oQmhrTy1hcmZ2MTRKNXFoUEx0Q2RLaFU2dXZmSWZ0VHhfeGhnWXAxTk9B?oc=5",
+   "pub": "2026-11-27 17:00",
+   "more": 0
+  },
+  {
+   "title": "[12차 전기본 의문점①] 2040년 전력수요 전망 165GW...근거는?",
+   "source": "뉴스;트리",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE10UUVXTE9xNlJSZ1IwTVZEMmFEcEVYWDhmQlNPNTZuVGFickxmRFBOU0RfbnZHTnh5bDlpNC1hMzZSNkhoVnJaaTdSTzV4YktlNDRKazBxandCcGZkaWVjU3Nn?oc=5",
+   "pub": "2026-11-27 17:00",
+   "more": 0
   },
   {
    "title": "재생에너지 전력망 접속권, ‘발전허가’ 아닌 ‘낙찰’ 때 준다",
@@ -51,18 +58,18 @@
    "more": 0
   },
   {
-   "title": "산업부, “관계 기관과 힘 합쳐 체코 두코바니 원전 사업 차질 없이 완수”",
-   "source": "국제신문",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQy13WVh2Nk1aQ0wtZWMzZHVFRW5LbmwwbkVmUWhFRUg4b0thcTROMUloOXN2bF8zaG9TWEI3bm5HRkJZbW8xMHBrSmNCdUVJLVZmSnpidU05TmhQNFUxa2FWV3pvMFhOTTYyNTRYX0RHRTJ5bzlJbFpjdDE0Snc5WTdEbjZaRWZ3eDBB?oc=5",
-   "pub": "2026-11-27 13:41",
-   "more": 1
-  },
-  {
    "title": "제주 산림 복원·탄소배출권 확보 ‘일석이조’",
    "source": "제주도민일보",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41Nk1jaDdHQ0tkVlh2Zk9IYWVLOHBGYWMxeDczaUFxek9KRkMyLV9fRENQbXVmSGpHNVYwQ2Q5TDlweXc2OHJISWU0VUZvRnVyX1N4cmEzYjI2SDlGdDdtdVFlTlVfUlBaWVhvM3RUcw?oc=5",
    "pub": "2026-11-27 13:38",
    "more": 3
+  },
+  {
+   "title": "정부, 재생에너지 시장 대수술…발전사, 구매자서 투자자 전환",
+   "source": "아시아투데이",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE54Y05FTkhCS3FnT1M5MlFha1JKclI0d1ltSGNuT0JqVVBNYWQ1MU9idkJqaThmLXRCNzEtNVU0Sl9LQXhFeEd2VWM1UzhBUkJFNi10ZGxJbEJxZGJZNVlFbzJDZk5Nd1A0U2VzdQ?oc=5",
+   "pub": "2026-11-27 12:57",
+   "more": 0
   },
   {
    "title": "전력거래소 이사회에 민간발전사·재생e 회원사 이사 추가",
@@ -72,13 +79,6 @@
    "more": 0
   },
   {
-   "title": "서울에너지공사, 공동주택 에너지믹스 활성화 방안 모색",
-   "source": "이투뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1RQm0wejNIYlhGUXc4dTBNZ2R2Ml92Ujd5TmV6aEhMWmN6MDlVZG5ndGMwNmxEbmV5TVo0aUpPdG8xblI4ZGpEdk8tU1BmZXM2a0FhVWFKWlY1am5ZUDA2ZlRITGNwLTBE0gFrQVVfeXFMTS1hZ182TmRQREJtTE5OVW5zNXRDYTVTN0NTc1ZMeTMzR1ZhVmlZbXE0TVlWNDBzN0c3aTdDQXV6eTJVbi10UGtoSGozSVFPQmF5d05weUgyOFgtT1FrUGRmOFlhOWtkaVptZjA?oc=5",
-   "pub": "2026-11-27 13:08",
-   "more": 3
-  },
-  {
    "title": "LNG선도 中 턱밑까지 쫓아왔는데…원가 상승에 K조선 이중고",
    "source": "미주중앙일보",
    "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zSExhdmNMV1pRM1hQR1NyQXppVmhKQmlhQkhwbURfdGpaVXhVRS1BNUJrOXNKUDc3Wnh3N0VSUElKWVVDbnBQNkgxY0oxQ1ZEMkE3M2JkRnNRclZsWUlka1lB?oc=5",
@@ -86,10 +86,10 @@
    "more": 1
   },
   {
-   "title": "벤틀리모터스, 크루 공장 ISO 14068-1 탄소중립 검증 받고 태양광 패널 운반에 화물 드론 투입",
-   "source": "모터피디",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8wYXA2cE9Kb0J3UEdKZFdlQ1JoT0NfWDNvQklJYVhVR1JzVDJvVE1NY3QxMlp1bFIwQ2o4ZkRIajhMZU9QMGkwSXJ6Z0VBQXBQNWZlU2Fzem5IT1g0SW55b1k1Z3ZseWpO?oc=5",
-   "pub": "2026-11-27 21:54",
+   "title": "중부발전, 용인 반도체클러스터 집단에너지사업 EPC 계약 체결",
+   "source": "한국전력신문",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBDUmhvOHVxNHZxX253Zm9mb09xSGRhV0dDNTNBcjlhRnIxSFVidEZBZDVuRnJsbW5fMzNoZUJVZm9oWjZmMnRrc1pfbHRERGhnWnVJWThmejJHUEZjMTJaRThoanhpSWRITEE?oc=5",
+   "pub": "2026-11-28 13:42",
    "more": 0
   },
   {
@@ -104,7 +104,7 @@
    "source": "에너지신문",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RTVZOWWhNem1ERUNOUGxUVXFhNU9rNGpTRmF5akp2THlsWTJmVnh6RGFTRTVBNXBVY25zdVp1OU01d2hIWUhabWRxc19aNlItdDhEVS05LWRhaUpKRzk0SUxQSXg0MGdzN1RDczlrSzY?oc=5",
    "pub": "2026-11-27 13:17",
-   "more": 15
+   "more": 17
   }
  ]
 }
