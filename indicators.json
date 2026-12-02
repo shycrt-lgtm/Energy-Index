@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 09:14",
+ "updated": "2026-12-02 15:02",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -38,9 +38,9 @@
    "name": "배출권(KAU)",
    "item": "KAU26",
    "unit": "원/톤",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "value": 29400.0,
-   "prev_date": "2026-11-27",
+   "prev_date": "2026-11-30",
    "prev_value": 29400.0
   },
   "rec": {
@@ -56,19 +56,19 @@
    "name": "원/달러 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-01",
-   "value": 1333.7,
-   "prev_date": "2026-11-30",
-   "prev_value": 1341.1
+   "date": "2026-12-02",
+   "value": 1324.7,
+   "prev_date": "2026-12-01",
+   "prev_value": 1333.7
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-01",
-   "value": 835.39,
-   "prev_date": "2026-11-30",
-   "prev_value": 840.92
+   "date": "2026-12-02",
+   "value": 823.82,
+   "prev_date": "2026-12-01",
+   "prev_value": 835.39
   }
  },
  "errors": {}
