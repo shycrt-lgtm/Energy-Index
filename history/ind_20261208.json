@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-08 07:04",
+ "updated": "2026-12-08 16:15",
  "items": {
   "jkm": {
    "name": "JKM LNG",
    "unit": "USD/MMBtu",
-   "date": "2026-12-04",
-   "value": 26.81,
-   "prev_date": "2026-12-03",
-   "prev_value": 26.98,
+   "date": "2026-12-07",
+   "value": 26.69,
+   "prev_date": "2026-12-04",
+   "prev_value": 26.81,
    "basis": "trade"
   },
   "dubai": {
    "name": "두바이유",
    "unit": "$/bbl",
-   "date": "2026-12-04",
-   "value": 84.61,
-   "prev_date": "2026-12-03",
-   "prev_value": 87.92
+   "date": "2026-12-07",
+   "value": 85.7,
+   "prev_date": "2026-12-04",
+   "prev_value": 84.61
   },
   "brent": {
    "name": "브렌트유",
    "unit": "$/bbl",
-   "date": "2026-12-04",
-   "value": 91.63,
-   "prev_date": "2026-12-03",
-   "prev_value": 92.94
+   "date": "2026-12-07",
+   "value": 89.89,
+   "prev_date": "2026-12-04",
+   "prev_value": 91.63
   },
   "wti": {
    "name": "WTI",
    "unit": "$/bbl",
-   "date": "2026-12-04",
-   "value": 83.15,
-   "prev_date": "2026-12-03",
-   "prev_value": 84.36
+   "date": "2026-12-07",
+   "value": 81.59,
+   "prev_date": "2026-12-04",
+   "prev_value": 83.15
   },
   "kau": {
    "name": "배출권(KAU)",
    "item": "KAU26",
    "unit": "원/톤",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "value": 29750.0,
-   "prev_date": "2026-12-03",
-   "prev_value": 29400.0
+   "prev_date": "2026-12-04",
+   "prev_value": 29750.0
   },
   "rec": {
    "name": "REC(육지)",
@@ -56,19 +56,19 @@
    "name": "원/달러 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-07",
-   "value": 1317.3,
-   "prev_date": "2026-12-04",
-   "prev_value": 1321.0
+   "date": "2026-12-08",
+   "value": 1315.2,
+   "prev_date": "2026-12-07",
+   "prev_value": 1317.3
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-07",
-   "value": 819.7,
-   "prev_date": "2026-12-04",
-   "prev_value": 820.9
+   "date": "2026-12-08",
+   "value": 820.1,
+   "prev_date": "2026-12-07",
+   "prev_value": 819.7
   }
  }
 }
