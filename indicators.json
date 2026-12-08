@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 02:05",
+ "updated": "2026-12-09 05:45",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -47,10 +47,10 @@
    "name": "REC",
    "item": "평균가",
    "unit": "원/REC",
-   "date": "2026-12-03",
-   "value": 69949.0,
-   "prev_date": "2026-12-01",
-   "prev_value": 70624.0
+   "date": "2026-12-08",
+   "value": 69564.0,
+   "prev_date": "2026-12-03",
+   "prev_value": 69949.0
   },
   "fx": {
    "name": "원/달러 환율",
