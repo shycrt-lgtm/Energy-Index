@@ -1,46 +1,46 @@
 {
- "updated": "2026-12-09 05:45",
+ "updated": "2026-12-09 15:01",
  "items": {
   "jkm": {
    "name": "JKM LNG",
    "unit": "USD/MMBtu",
-   "date": "2026-12-07",
-   "value": 26.69,
-   "prev_date": "2026-12-04",
-   "prev_value": 26.81,
+   "date": "2026-12-08",
+   "value": 26.77,
+   "prev_date": "2026-12-07",
+   "prev_value": 26.69,
    "basis": "trade"
   },
   "dubai": {
    "name": "두바이유",
    "unit": "$/bbl",
-   "date": "2026-12-07",
-   "value": 85.7,
-   "prev_date": "2026-12-04",
-   "prev_value": 84.61
+   "date": "2026-12-08",
+   "value": 84.1,
+   "prev_date": "2026-12-07",
+   "prev_value": 85.7
   },
   "brent": {
    "name": "브렌트유",
    "unit": "$/bbl",
-   "date": "2026-12-07",
-   "value": 89.89,
-   "prev_date": "2026-12-04",
-   "prev_value": 91.63
+   "date": "2026-12-08",
+   "value": 90.75,
+   "prev_date": "2026-12-07",
+   "prev_value": 89.89
   },
   "wti": {
    "name": "WTI",
    "unit": "$/bbl",
-   "date": "2026-12-07",
-   "value": 81.59,
-   "prev_date": "2026-12-04",
-   "prev_value": 83.15
+   "date": "2026-12-08",
+   "value": 82.29,
+   "prev_date": "2026-12-07",
+   "prev_value": 81.59
   },
   "kau": {
    "name": "배출권(KAU)",
    "item": "KAU26",
    "unit": "원/톤",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "value": 29750.0,
-   "prev_date": "2026-12-04",
+   "prev_date": "2026-12-07",
    "prev_value": 29750.0
   },
   "rec": {
@@ -56,19 +56,19 @@
    "name": "원/달러 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-08",
-   "value": 1315.2,
-   "prev_date": "2026-12-07",
-   "prev_value": 1317.3
+   "date": "2026-12-09",
+   "value": 1316.8,
+   "prev_date": "2026-12-08",
+   "prev_value": 1315.2
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-08",
-   "value": 820.1,
-   "prev_date": "2026-12-07",
-   "prev_value": 819.7
+   "date": "2026-12-09",
+   "value": 819.13,
+   "prev_date": "2026-12-08",
+   "prev_value": 820.1
   }
  },
  "errors": {}
