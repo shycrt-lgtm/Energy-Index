@@ -1,6 +1,13 @@
 {
- "updated": "2026-12-12 08:47",
+ "updated": "2026-12-12 20:55",
  "items": [
+  {
+   "title": "독일, 재생에너지 개혁안 의결…보조금 축소, 전력망 건설 가속화",
+   "source": "이투뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA3c2FVNEhjRUtVYVFnd3FaZEFQck40Nmc0Z0M0X0laSGdVUjBwVXpFOGpsUVl3RUkwdU5qYTVGalRNRkpDVjJLVFlpN3AydW9jZDltMVFHVjUxcWRwLU1adUlVeHY5RlHSAWtBVV95cUxPdERCT2hPZ0M5N2RmZ2FhMENySHlNYWlVdUQ1MG1fWlE1SzVfUEw0cFlZdVFYY21OU01OdGMxN0U3Uk9tTHBtcm1lc2FOMnhscEEzVWFPOGMwMWVkUG5aRTNQZmdPb1A5Rl9QYw?oc=5",
+   "pub": "2026-12-12 15:55",
+   "more": 0
+  },
   {
    "title": "겨울철 재난 대비…한수원·기후부·산업부 머리 맞댔다",
    "source": "전기신문",
@@ -16,25 +23,32 @@
    "more": 0
   },
   {
+   "title": "태양광발전도 계통전압 제어…전력계통 안정화 기여",
+   "source": "인사이트N파워",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WWnQyaGtBNk5scU1Ua0FsYXZDUjVuTk92MDNGUjhFN0x5enphck9EREw3VklrNVI3ekJ2alJEV05zdHdZLUlxQmZKMnpRaVZ6UzBLZDBGeHNoeDhRNFhlLUhYM0tZdw?oc=5",
+   "pub": "2026-12-12 13:55",
+   "more": 0
+  },
+  {
+   "title": "12차 전기본 원전 공론화 개막…2040년 비중 32%p 격차",
+   "source": "에너지안전신문",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBDblRJclhKcVp5VXpaUEFlM0ZqWm5Dc0Zxamg0aGI1R1llSWFUVnJRdmZVN0VXYk9WcTlaNThYc1lVQl9iTXc4NWlVMk82aVVMdXVMN0lGMUxuTWhZMGtGY3M1MFg?oc=5",
+   "pub": "2026-12-12 08:41",
+   "more": 0
+  },
+  {
    "title": "충남도의회, 탄소중립 달성 위한 탄소 제거(CDR) 정책 제안",
    "source": "충청메시지",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5RS21HSVBtVTEydzdSZmxzUm9oWTBYc19WS3NlWUlPejFzZGRVN2JReE56czVSbzhkYTZVMFZUemJGVk9vU2VveHlMMENJS21xendjS2d1eUM0dUZvbzRTQ054ZzJtUm9pNkJ3?oc=5",
    "pub": "2026-12-11 23:26",
-   "more": 0
+   "more": 1
   },
   {
-   "title": "EU, 에너지집약 산업 전력망 차등요금제 추진…탈탄소·전기화 사업에 접속 우선권",
-   "source": "임팩트온",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iam1neW9yV3h4RnZROUlzdmlZRnNmWXZtVFNFNEhzOEotd1VydlgtdXRKYjAyOWszS050ZUFtSi1TWDMxa1R5RlN6OHNvU1VJNklYR1RGbmpWd2Y1c3FrcXV4d0cydUdtVGc?oc=5",
-   "pub": "2026-12-11 11:29",
-   "more": 0
-  },
-  {
-   "title": "변전소 유치한 고창, 태양광으로 연 13억 번다…‘계통햇빛소득마을’ 1호 추진",
-   "source": "서울경제",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsZGpNamQ3bE1UR1g4TmpTQkFVaDZCd1VaYmVjbWJ4WUFzeFg1NFpZUTNYN2JsWnVRMjhPcFBsY0tkSFJDMXJFMjdudWctNm1RUFHSAVNBVV95cUxNeWdsVHhyekV1ajczczRFdC1Nck1hZUlWUTBZRmFXaEtTQTJTV3NWTW92QW1rQm9HQ1ZZQzBKYmppSGhMYnVsMU0zOHVKb1FWR2ZITQ?oc=5",
-   "pub": "2026-12-11 09:00",
-   "more": 0
+   "title": "김재준 시장 “오성산 태양광, 주민 생활환경 영향 땐 허가하지 않겠다”",
+   "source": "투데이 군산",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZcTlMeFZHdnRRY0dlX1dUTlVRSjlwYWlXdENnUE5IT1htbGstQ25Mb2xZZk10V3N1YnI4VkNFTlBhQ3p6REw5YWlWaUV0YndGeDc2OXR3NVhqbS1CYlF4UDFkSHVwdUNIbEcyU0xnZFc?oc=5",
+   "pub": "2026-12-11 17:49",
+   "more": 1
   },
   {
    "title": "이례적 겨울 장마에 역대 최장·최대 태양광 공백",
@@ -58,6 +72,13 @@
    "more": 1
   },
   {
+   "title": "[특별연재] 이종호 박사 '한국형 우주태양에너지발전, 승산 있다'...제5회 \"유휴부지·해상풍력 다변화와 송전망·차세대 ESS 선제 확충이 관건\"",
+   "source": "산경e뉴스",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFByR1IteHdTRUNjMVMtejZlTWtNNV9FR3QzUHJ6OUVqY2FwTGtncDRWRVZjcXZtNUxYU2RjR3Z3Z2lEdW0wcE9qcmU5RllZWHBpSC1yWFphN3VPRU1xMnFwdHd4eDByT3M?oc=5",
+   "pub": "2026-12-12 11:55",
+   "more": 0
+  },
+  {
    "title": "\"탄소 56만톤 내뿜는데...동서발전 제주LNG 감사 구멍 숭숭\"",
    "source": "뉴스펭귄",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBEUUVzZEd1czlvdHlCaHozZWVZcnhMQTJIdlJBN1pvcklUb2Zra05KeW5kdEZHcXFWT1lmZ0ZldkdSNEN3WS11Uk5VYlNQUzJ2RDEyUl9uYllLLXU2Y1pKdE5EVnYwNzJEV29zS2V3UGFBQdIBckFVX3lxTFBEUUVzZEd1czlvdHlCaHozZWVZcnhMQTJIdlJBN1pvcklUb2Zra05KeW5kdEZHcXFWT1lmZ0ZldkdSNEN3WS11Uk5VYlNQUzJ2RDEyUl9uYllLLXU2Y1pKdE5EVnYwNzJEV29zS2V3UGFBQQ?oc=5",
@@ -65,46 +86,25 @@
    "more": 0
   },
   {
-   "title": "대구시·한국가스공사, 탄소중립·에너지전환 협력 본격화!",
-   "source": "누리일보",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GWDBFUHhaUUV5UUh4OFVDanFhRkJPcXhCY2RrSzVabEk4MFBadGVra3FFSmVhZlZQQ283VnRSa1o1V3dTa2FDMTd1RmJuNHBwdUxCZ0RzVGY1Wk4x?oc=5",
-   "pub": "2026-12-11 15:30",
-   "more": 1
-  },
-  {
-   "title": "퍼시픽 인바이러먼트 “탄소중립항만, 재생에너지·선박 전기화가 관건”",
-   "source": "헤럴드경제",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1RNV9fYjl3Q1o4YV9kc0VCOTJfQWpFa2tadkhGTnJlNXFWMkFfLVl6UGVsXzNUMDlPeG1raUlWV3hNNHpQMlJzcmZHclRyMWRCck1kVjlrYw?oc=5",
-   "pub": "2026-12-11 15:12",
-   "more": 1
-  },
-  {
-   "title": "세계 태양광 발전량, 2034년 석탄·2035년 가스 추월 전망",
-   "source": "AI타임스",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ISS1WVWVtQ1pDb1o4aXZCaEljMjdmczBoMk5XTEFWakZGa2hNbjBBQ1NhSjRITWRjbjZIVEFXcVpPb0NRVEs5ZnV1dmptVzJEeWhfd0Q1Vkk0NnRVMGQwVU9oQmJBc0ptemc?oc=5",
-   "pub": "2026-12-11 11:05",
+   "title": "전력거래소, 49.8MW 태양광발전소 원격 전압제어 검증… 내년부터 성능시험 확대",
+   "source": "로이슈",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5IVEFVSko0UExmTWQ5MThNQkNJRlN5ZkZSS1FMX1BDM25zRE96SjM1M0JaSFlzWEJlMTMxeEtJT0R5c1FsMUxZVml5SXVLMUNQWDNfS1RyZW9oSE9YX1NrV0JlWUYyVnhCc0diM0Q2eUhqcUZhbmx0VkJB?oc=5",
+   "pub": "2026-12-11 17:57",
    "more": 0
   },
   {
-   "title": "【ESG Deal】리반, 합성 천연가스 설비 양산·EDF, 신규 원전 6기 건설·하버, 전기차 충전 인프라 투자",
-   "source": "임팩트온",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1aQzgxdFc1aWNPcWNwX1JVU2x1NWhBQ3BhakFwbUxnYmx1OU9XOGpWQm15Uy1lMTlJWGFiaDVuV2hoQUZGQWUwbGtUZ216ZG5nc2U5dEl4eW5NdzJMRnFBblhtQWRzZ0UtdkE?oc=5",
-   "pub": "2026-12-11 09:52",
+   "title": "부평구 장애인거주시설 '성촌의 집'에 17kW 태양광 발전설비 설치",
+   "source": "매일일보",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE16LUVPRjIzT0kxNkV5dFdLb0xyX3MxRGxSMDRhSXBtRDlRRmNZdkFodDZXSnZ3bGZ2WDhqUndxcXBYb0FmSWdFR2F4UlFkb3RTMkd6X2NuOVhvYTRmeU5ZWnNSN1Q?oc=5",
+   "pub": "2026-12-11 13:49",
+   "more": 2
+  },
+  {
+   "title": "탄소중립이 여는 새 시장…히트펌프·해상풍력·전력망, 韓 성장동력으로",
+   "source": "ESG경제",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RZFBZeU1PWlEtc09kZkdCZDYyY2pIY0hyQWpISjZzVzhMZko1OVpjR2ZiVkJVZ041WTc4VFdBZWUwdTJZeHY4RllHWGxuQnhGdU96YVF0Y0ZFMWR5ZVZZeTU4VXNRbVhYTGZPYw?oc=5",
+   "pub": "2026-12-11 13:45",
    "more": 0
-  },
-  {
-   "title": "저탄소 시장기회를 산업 성장으로: 히트펌프, 해상풍력, 전력망의 사업화 전략",
-   "source": "kpmg.com",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12dkFiRWlvNF9pYmFJSTgtbGlfVlFrZ0ZFaXV5MDRJRVdzUDdJel84N3c4aDhHVXRBMWFaOEtPMVM5NXg2YklvX0dmeFY4dWRpWmhUaUY1eklQaTlEZVJtZC1ibHpGdG1yejhRMW9Lc04?oc=5",
-   "pub": "2026-12-11 05:46",
-   "more": 1
-  },
-  {
-   "title": "전력거래소, 태양광발전소 단지 제어기 개발·전압제어 원격시험 성공",
-   "source": "데일리안",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOdUFNZHROU3JSbklzcWJjZUdUOGlTdHo2Q0J5S0FYbUZnOFNBOEtYa1dZS3JoZUh3OG5lVm4tNHZ4MmRBOEtPcDJwemRVMXZRbW5WMHdMQmxCZGRHNkVRbUFPaUVuVGlWaFpDODFnZ1N2OWVPV1QyVmRNXzFGM0lJdXVCNnd1bUs0eDNUN3gwdzVjem1hcG8wMXBEYlFZWEtpZkpGMnhzWjhlUFpFRlJkZnpELWNGaXJvbV9JVV91dmFBeU8xTGh2QmlfVFRoZXRqUkFjY3FSUkN5V3BmTUVpSTFzLUk5V1JILW1lRTN2SUJtU2lqYW5COHNtNXhuQno1aGtObEMzXzBnajNGQXZDei1CbEt3QVhiQnczbFBTenhHdw?oc=5",
-   "pub": "2026-12-11 09:40",
-   "more": 21
   }
  ]
 }
