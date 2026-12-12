@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 07:19",
+ "updated": "2026-12-12 10:47",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -13,26 +13,26 @@
   "dubai": {
    "name": "두바이유",
    "unit": "$/bbl",
-   "date": "2026-12-10",
-   "value": 83.01,
-   "prev_date": "2026-12-09",
-   "prev_value": 84.71
+   "date": "2026-12-11",
+   "value": 79.1,
+   "prev_date": "2026-12-10",
+   "prev_value": 83.01
   },
   "brent": {
    "name": "브렌트유",
    "unit": "$/bbl",
-   "date": "2026-12-10",
-   "value": 90.18,
-   "prev_date": "2026-12-09",
-   "prev_value": 89.7
+   "date": "2026-12-11",
+   "value": 84.77,
+   "prev_date": "2026-12-10",
+   "prev_value": 90.18
   },
   "wti": {
    "name": "WTI",
    "unit": "$/bbl",
-   "date": "2026-12-10",
-   "value": 81.91,
-   "prev_date": "2026-12-09",
-   "prev_value": 82.01
+   "date": "2026-12-11",
+   "value": 77.2,
+   "prev_date": "2026-12-10",
+   "prev_value": 81.91
   },
   "kau": {
    "name": "배출권(KAU)",
@@ -44,11 +44,11 @@
    "prev_value": 29800.0
   },
   "rec": {
-   "name": "REC(육지)",
+   "name": "REC",
    "item": "평균가",
    "unit": "원/REC",
    "date": "2026-12-10",
-   "value": 69449.0,
+   "value": 69497.0,
    "prev_date": "2026-12-08",
    "prev_value": 69641.0
   },
