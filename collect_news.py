@@ -107,6 +107,11 @@ LNG_MIN = 2
 LNG_RE = re.compile(r"LNG|액화천연가스|천연가스|가스공사|\bJKM\b|\bTTF\b|헨리\s*허브|LNG선|인수기지")
 SIM = 0.50            # 제목 글자 유사도 기준(이 이상이면 같은 기사로 봄)
 JAC = 0.25            # 두 글자 조각 겹침 비율 기준(이 이상이면 같은 기사로 봄)
+# 같은 소식을 매체마다 다른 제목으로 쓴 기사(예: 용량시장 본입찰 1.3GW)는 위 기준으로 안 묶이므로, 주제 단위로 한 번 더 묶어
+# 한 주제는 TOPIC_MAX 건까지만 노출한다. 이미 뽑힌 기사와 제목 낱말 조각 겹침(짧은 쪽 기준)이 TOPIC_SIM 이상이면 그 기사의 주제로 본다.
+# 겹침은 history 제목에 흔한 조각(전력·시장·요금·태양 등)일수록 가볍게 친다(흔한 낱말만 같아서 묶이는 것 방지).
+TOPIC_MAX = 2
+TOPIC_SIM = 0.25
 # 시장과 관련 깊은 낱말(제목에 있으면 가산) / 시장과 무관한 행사·인사·홍보 낱말(제목에 있으면 감점)
 CORE = ["SMP", "전력시장", "전력도매", "도매가격", "계통한계", "LNG", "천연가스", "도시가스", "가스요금", "전기요금", "요금",
         "가격", "배출권", "탄소", "REC", "열병합", "집단에너지", "한전", "한국전력", "전력거래소", "가스공사", "수급",
@@ -331,6 +336,43 @@ def same(a, b, ga, gb):
         return True
     return len(ga & gb) / max(1, len(ga | gb)) >= JAC
 
+def topic_toks(t):
+    t = re.sub(r"\[[^\]]*\]|\([^)]*\)|【[^】]*】", " ", t)
+    t = re.sub(r"(\d)\.(\d)", r"\1\2", t).lower()               # 1.3GW -> 13gw
+    out = set()
+    for w in re.findall(r"[0-9a-z]+|[가-힣]+", t):
+        if re.match(r"[가-힣]", w):
+            out |= {w[i:i+2] for i in range(len(w) - 1)}
+        else:
+            out.add(w)
+    return out
+
+_topic_w = {}
+def load_topic_weights():
+    """history 제목의 낱말 조각 빈도로 가중치(흔할수록 작게). history가 없으면 모두 1"""
+    import glob, math
+    titles = set()
+    for f in sorted(glob.glob("history/news_*.json"))[-30:]:
+        try:
+            titles |= {x["title"] for x in json.load(open(f, encoding="utf-8"))["items"]}
+        except Exception:
+            pass
+    df = {}
+    for t in titles:
+        for x in topic_toks(t):
+            df[x] = df.get(x, 0) + 1
+    n = len(titles)
+    _topic_w.clear()
+    _topic_w.update({x: math.log((n + 1) / (c + 1)) for x, c in df.items()})
+    _topic_w["__max"] = math.log(n + 1) if n else 1.0
+
+def topic_sim(a, b):
+    if not a or not b:
+        return 0.0
+    dflt = _topic_w.get("__max", 1.0)
+    w = lambda s: sum(_topic_w.get(x, dflt) for x in s)
+    return w(a & b) / max(1e-9, min(w(a), w(b)))
+
 def score(g):
     t = g["item"]["title"]
     comp = has_company(t)
@@ -474,25 +516,43 @@ def main():
         m = re.search(r"[A-Za-z가-힣]{2,}", re.sub(r"\[[^\]]*\]", " ", g["item"]["title"]))
         return m.group(0)[:3] if m else ""
     top, cnt = [], {}
+    load_topic_weights()
+    picked = []       # (낱말 조각, 주제 번호) — 뽑힌 기사
+    tcnt = {}
+    def topics_of(g):
+        tk = topic_toks(g["item"]["title"])
+        return tk, {t for ptk, t in picked if topic_sim(tk, ptk) >= TOPIC_SIM}
+    def topic_full(g):
+        return any(tcnt[t] >= TOPIC_MAX for t in topics_of(g)[1])
+    def take(g):
+        top.append(g)
+        cnt[lead(g)] = cnt.get(lead(g), 0) + 1
+        tk, ts = topics_of(g)
+        t = min(ts) if ts else len(tcnt)
+        picked.append((tk, t))
+        tcnt[t] = tcnt.get(t, 0) + 1
     # LNG 기사를 먼저 LNG_MIN 건까지 확보(점수 높은 순, 발행일 검증 통과분)
     lng_pool = sorted([g for g in allg if LNG_RE.search(g["item"]["title"]) and score(g)[1] >= 1],
                       key=lambda g: (score(g)[0], g["item"]["pub"].timestamp()), reverse=True)
     for g in lng_pool:
         if len(top) >= LNG_MIN:
             break
-        if is_stale(g["item"], now):
+        if topic_full(g) or is_stale(g["item"], now):
             continue
-        top.append(g)
-        cnt[lead(g)] = cnt.get(lead(g), 0) + 1
+        take(g)
     print(f">> [뉴스] LNG 기사 {len(top)}건 우선 확보(후보 {len(lng_pool)}건)")
     pool = [g for g in groups if g not in top]
+    skipped_topic = 0
     while pool and len(top) < TOP_N:
         best = max(pool, key=lambda g: (score(g)[0] - (0 if has_company(g["item"]["title"]) else 4 * cnt.get(lead(g), 0)), g["item"]["pub"].timestamp()))
         pool.remove(best)
+        if topic_full(best):
+            skipped_topic += 1
+            continue
         if is_stale(best["item"], now):
             continue
-        top.append(best)
-        cnt[lead(best)] = cnt.get(lead(best), 0) + 1
+        take(best)
+    print(f">> [뉴스] 같은 주제 {TOPIC_MAX}건 초과로 {skipped_topic}건 제외")
     # 화면 순서: 그룹 사업장 → 정책·사고 → 일반 → 기술, 같은 구분 안에서는 우선 언론사 순서 → 최신순
     top.sort(key=lambda g: (g.get("filler", False), tier(g["item"]["title"]), src_rank(g["item"]["source"]), -g["item"]["pub"].timestamp()))
     items = [{"title": g["item"]["title"], "source": g["item"]["source"], "link": g["item"]["link"],
