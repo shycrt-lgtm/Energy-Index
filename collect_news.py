@@ -111,7 +111,7 @@ JAC = 0.25            # 두 글자 조각 겹침 비율 기준(이 이상이면 
 # 한 주제는 TOPIC_MAX 건까지만 노출한다. 이미 뽑힌 기사와 제목 낱말 조각 겹침(짧은 쪽 기준)이 TOPIC_SIM 이상이면 그 기사의 주제로 본다.
 # 겹침은 history 제목에 흔한 조각(전력·시장·요금·태양 등)일수록 가볍게 친다(흔한 낱말만 같아서 묶이는 것 방지).
 TOPIC_MAX = 2
-TOPIC_SIM = 0.25
+TOPIC_SIM = 0.18
 # 시장과 관련 깊은 낱말(제목에 있으면 가산) / 시장과 무관한 행사·인사·홍보 낱말(제목에 있으면 감점)
 CORE = ["SMP", "전력시장", "전력도매", "도매가격", "계통한계", "LNG", "천연가스", "도시가스", "가스요금", "전기요금", "요금",
         "가격", "배출권", "탄소", "REC", "열병합", "집단에너지", "한전", "한국전력", "전력거래소", "가스공사", "수급",
@@ -348,20 +348,23 @@ def topic_toks(t):
     return out
 
 _topic_w = {}
-def load_topic_weights():
-    """history 제목의 낱말 조각 빈도로 가중치(흔할수록 작게). history가 없으면 모두 1"""
+def load_topic_weights(today=None):
+    """history 제목의 낱말 조각이 나온 날 수로 가중치(여러 날 흔할수록 작게). 한 날 몰린 주제가 스스로 가벼워지지 않도록
+    날 단위로 세고, 오늘 파일은 뺀다. history가 없으면 모두 1"""
     import glob, math
-    titles = set()
-    for f in sorted(glob.glob("history/news_*.json"))[-30:]:
+    df, n = {}, 0
+    for f in sorted(glob.glob("history/news_*.json"))[-31:]:
+        if today and f.endswith(f"news_{today}.json"):
+            continue
         try:
-            titles |= {x["title"] for x in json.load(open(f, encoding="utf-8"))["items"]}
+            toks = set()
+            for x in json.load(open(f, encoding="utf-8"))["items"]:
+                toks |= topic_toks(x["title"])
         except Exception:
-            pass
-    df = {}
-    for t in titles:
-        for x in topic_toks(t):
+            continue
+        n += 1
+        for x in toks:
             df[x] = df.get(x, 0) + 1
-    n = len(titles)
     _topic_w.clear()
     _topic_w.update({x: math.log((n + 1) / (c + 1)) for x, c in df.items()})
     _topic_w["__max"] = math.log(n + 1) if n else 1.0
@@ -516,14 +519,18 @@ def main():
         m = re.search(r"[A-Za-z가-힣]{2,}", re.sub(r"\[[^\]]*\]", " ", g["item"]["title"]))
         return m.group(0)[:3] if m else ""
     top, cnt = [], {}
-    load_topic_weights()
-    picked = []       # (낱말 조각, 주제 번호) — 뽑힌 기사
+    load_topic_weights(now.strftime("%Y%m%d"))
+    picked = []       # (낱말 조각, 주제 번호) — 뽑힌 기사와, 주제가 차서 빠진 기사(같은 주제를 이어서 알아보는 데 씀)
     tcnt = {}
     def topics_of(g):
         tk = topic_toks(g["item"]["title"])
         return tk, {t for ptk, t in picked if topic_sim(tk, ptk) >= TOPIC_SIM}
     def topic_full(g):
-        return any(tcnt[t] >= TOPIC_MAX for t in topics_of(g)[1])
+        tk, ts = topics_of(g)
+        full = [t for t in ts if tcnt[t] >= TOPIC_MAX]
+        if full:
+            picked.append((tk, min(full)))
+        return bool(full)
     def take(g):
         top.append(g)
         cnt[lead(g)] = cnt.get(lead(g), 0) + 1
