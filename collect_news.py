@@ -131,6 +131,9 @@ NOISE_HARD = NOISE_HARD + GAMBLE_NOISE
 # 시장조사 보고서 판매성 제목(언론사명이 달라도 걸러냄)
 REPORT_NOISE = ["CAGR", "연평균 성장률", "시장 보고서", "시장조사 보고서", "시장 조사 보고서", "리서치 보고서", "market report", "market size", "market analysis", "market forecast"]
 NOISE_HARD = NOISE_HARD + REPORT_NOISE
+# 에너지와 무관한 생활·유통 플랫폼 기사(예: 배달앱 수수료 상한제 — '상한제' 등 낱말 때문에 섞여 들어옴)
+OFFTOPIC_NOISE = ["배달앱", "배달 앱", "배달플랫폼", "배달 플랫폼", "배달수수료", "배달 수수료", "배달의민족", "배민", "쿠팡이츠", "요기요", "땡겨요"]
+NOISE_HARD = NOISE_HARD + OFFTOPIC_NOISE
 NOISE_SOFT = ["설명회", "포럼", "세미나", "워크숍", "개최", "성료", "간담회", "발대식", "캠페인"]
 
 # 세미나·교육 홍보성 제목: "[10.30] ..." 처럼 날짜 말머리가 붙거나, 참가 모집·사전등록·수강 안내 같은 낱말이 있는 광고성 기사
@@ -155,7 +158,7 @@ def noise_hits(t):
     if STOCK_AD_RE.search(t):
         hits.append("투자홍보")
     if has_company(t):
-        hits = [w for w in hits if w in PHOTO_NOISE or w in GAMBLE_NOISE]
+        hits = [w for w in hits if w in PHOTO_NOISE or w in GAMBLE_NOISE or w in OFFTOPIC_NOISE]
     return hits
 
 # 사용자가 중점으로 보는 주제(제목에 있으면 크게 가산)
