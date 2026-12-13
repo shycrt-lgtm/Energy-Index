@@ -339,6 +339,27 @@ def same(a, b, ga, gb):
         return True
     return len(ga & gb) / max(1, len(ga | gb)) >= JAC
 
+# 같은 뜻 다른 표기를 하나로 묶은 개념 낱말(제목이 달라도 같은 소식인지 알아보는 데 씀). 수량(1.3GW·150MW)은 그 자체로 강한 단서.
+CONCEPTS = {"#lng": r"LNG|액화천연가스", "#chp": r"열병합", "#bid": r"입찰|공고|공모", "#new": r"신설|신규|새로\s*짓|허용",
+            "#cap": r"용량\s*시장|용량\s*입찰", "#plan": r"전기본|전력수급기본계획", "#rps": r"RPS|REC", "#nuke": r"원전|원자력|SMR",
+            "#ets": r"배출권", "#tariff": r"전기\s*요금|가스\s*요금", "#smp": r"SMP|도매\s*가격|전력\s*도매"}
+_CONCEPT_RE = {k: re.compile(v, re.I) for k, v in CONCEPTS.items()}
+
+def concepts(t):
+    return {k for k, r in _CONCEPT_RE.items() if r.search(t)}
+
+def qty(t):
+    return {m.group(1).replace(",", "") + m.group(2).lower() for m in re.finditer(r"(\d[\d.,]*)\s*(GW|MW|TWh|GWh|㎿|기가와트)", t, re.I)}
+
+def same_topic(ta, tb, tka, tkb):
+    """같은 소식으로 볼지: 제목 낱말 조각 겹침, 또는 같은 수량(1.3GW 등) + 개념 1개 이상, 또는 개념 3개 이상 공유"""
+    if topic_sim(tka, tkb) >= TOPIC_SIM:
+        return True
+    ca, cb = concepts(ta), concepts(tb)
+    if qty(ta) & qty(tb) and ca & cb:
+        return True
+    return len(ca & cb) >= 3
+
 def topic_toks(t):
     t = re.sub(r"\[[^\]]*\]|\([^)]*\)|【[^】]*】", " ", t)
     t = re.sub(r"(\d)\.(\d)", r"\1\2", t).lower()               # 1.3GW -> 13gw
@@ -523,23 +544,34 @@ def main():
         return m.group(0)[:3] if m else ""
     top, cnt = [], {}
     load_topic_weights(now.strftime("%Y%m%d"))
-    picked = []       # (낱말 조각, 주제 번호) — 뽑힌 기사와, 주제가 차서 빠진 기사(같은 주제를 이어서 알아보는 데 씀)
-    tcnt = {}
+    picked = []       # (제목, 낱말 조각, 주제 번호) — 뽑힌 기사와, 주제가 차서 빠진 기사(같은 주제를 이어서 알아보는 데 씀)
+    tcnt = {}         # 주제 번호 -> 뽑힌 건수
+    tpar = {}         # 한 기사가 두 주제에 걸치면 두 주제를 하나로 합침
+    def troot(t):
+        while tpar.get(t, t) != t:
+            t = tpar[t]
+        return t
     def topics_of(g):
-        tk = topic_toks(g["item"]["title"])
-        return tk, {t for ptk, t in picked if topic_sim(tk, ptk) >= TOPIC_SIM}
+        ti = g["item"]["title"]; tk = topic_toks(ti)
+        return ti, tk, {troot(t) for pt, ptk, t in picked if same_topic(ti, pt, tk, ptk)}
+    def merge(ts):
+        ts = sorted(ts)
+        for t in ts[1:]:
+            tpar[t] = ts[0]
+            tcnt[ts[0]] = tcnt.get(ts[0], 0) + tcnt.pop(t, 0)
+        return ts[0]
     def topic_full(g):
-        tk, ts = topics_of(g)
-        full = [t for t in ts if tcnt[t] >= TOPIC_MAX]
-        if full:
-            picked.append((tk, min(full)))
-        return bool(full)
+        ti, tk, ts = topics_of(g)
+        if ts and sum(tcnt.get(t, 0) for t in ts) >= TOPIC_MAX:
+            picked.append((ti, tk, merge(ts)))
+            return True
+        return False
     def take(g):
         top.append(g)
         cnt[lead(g)] = cnt.get(lead(g), 0) + 1
-        tk, ts = topics_of(g)
-        t = min(ts) if ts else len(tcnt)
-        picked.append((tk, t))
+        ti, tk, ts = topics_of(g)
+        t = merge(ts) if ts else len(picked) + 1000
+        picked.append((ti, tk, t))
         tcnt[t] = tcnt.get(t, 0) + 1
     # LNG 기사를 먼저 LNG_MIN 건까지 확보(점수 높은 순, 발행일 검증 통과분)
     lng_pool = sorted([g for g in allg if LNG_RE.search(g["item"]["title"]) and score(g)[1] >= 1],
