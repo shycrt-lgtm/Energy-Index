@@ -1,47 +1,47 @@
 {
- "updated": "2026-12-15 08:15",
+ "updated": "2026-12-15 14:31",
  "items": {
   "jkm": {
    "name": "JKM LNG",
    "unit": "USD/MMBtu",
-   "date": "2026-12-11",
-   "value": 26.47,
-   "prev_date": "2026-12-10",
-   "prev_value": 26.62,
+   "date": "2026-12-14",
+   "value": 26.35,
+   "prev_date": "2026-12-11",
+   "prev_value": 26.47,
    "basis": "trade"
   },
   "dubai": {
    "name": "두바이유",
    "unit": "$/bbl",
-   "date": "2026-12-11",
-   "value": 79.1,
-   "prev_date": "2026-12-10",
-   "prev_value": 83.01
+   "date": "2026-12-14",
+   "value": 79.01,
+   "prev_date": "2026-12-11",
+   "prev_value": 79.1
   },
   "brent": {
    "name": "브렌트유",
    "unit": "$/bbl",
-   "date": "2026-12-11",
-   "value": 84.77,
-   "prev_date": "2026-12-10",
-   "prev_value": 90.18
+   "date": "2026-12-14",
+   "value": 84.78,
+   "prev_date": "2026-12-11",
+   "prev_value": 84.77
   },
   "wti": {
    "name": "WTI",
    "unit": "$/bbl",
-   "date": "2026-12-11",
-   "value": 77.2,
-   "prev_date": "2026-12-10",
-   "prev_value": 81.91
+   "date": "2026-12-14",
+   "value": 77.52,
+   "prev_date": "2026-12-11",
+   "prev_value": 77.2
   },
   "kau": {
    "name": "배출권(KAU)",
    "item": "KAU26",
    "unit": "원/톤",
-   "date": "2026-12-11",
-   "value": 29850.0,
-   "prev_date": "2026-12-10",
-   "prev_value": 29800.0
+   "date": "2026-12-14",
+   "value": 30000.0,
+   "prev_date": "2026-12-11",
+   "prev_value": 29850.0
   },
   "rec": {
    "name": "REC",
@@ -56,19 +56,19 @@
    "name": "원/달러 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-14",
-   "value": 1331.5,
-   "prev_date": "2026-12-11",
-   "prev_value": 1319.6
+   "date": "2026-12-15",
+   "value": 1321.5,
+   "prev_date": "2026-12-14",
+   "prev_value": 1331.5
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-14",
-   "value": 824.82,
-   "prev_date": "2026-12-11",
-   "prev_value": 816.53
+   "date": "2026-12-15",
+   "value": 816.57,
+   "prev_date": "2026-12-14",
+   "prev_value": 824.82
   }
  }
 }
