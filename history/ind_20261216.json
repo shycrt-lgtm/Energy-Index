@@ -1,0 +1,74 @@
+{
+ "updated": "2026-12-16 00:36",
+ "items": {
+  "jkm": {
+   "name": "JKM LNG",
+   "unit": "USD/MMBtu",
+   "date": "2026-12-14",
+   "value": 26.35,
+   "prev_date": "2026-12-11",
+   "prev_value": 26.47,
+   "basis": "trade"
+  },
+  "dubai": {
+   "name": "두바이유",
+   "unit": "$/bbl",
+   "date": "2026-12-14",
+   "value": 79.01,
+   "prev_date": "2026-12-11",
+   "prev_value": 79.1
+  },
+  "brent": {
+   "name": "브렌트유",
+   "unit": "$/bbl",
+   "date": "2026-12-14",
+   "value": 84.78,
+   "prev_date": "2026-12-11",
+   "prev_value": 84.77
+  },
+  "wti": {
+   "name": "WTI",
+   "unit": "$/bbl",
+   "date": "2026-12-14",
+   "value": 77.52,
+   "prev_date": "2026-12-11",
+   "prev_value": 77.2
+  },
+  "kau": {
+   "name": "배출권(KAU)",
+   "item": "KAU26",
+   "unit": "원/톤",
+   "date": "2026-12-14",
+   "value": 30000.0,
+   "prev_date": "2026-12-11",
+   "prev_value": 29850.0
+  },
+  "rec": {
+   "name": "REC",
+   "item": "평균가",
+   "unit": "원/REC",
+   "date": "2026-12-10",
+   "value": 69497.0,
+   "prev_date": "2026-12-08",
+   "prev_value": 69641.0
+  },
+  "fx": {
+   "name": "원/달러 환율",
+   "item": "매매기준율",
+   "unit": "원",
+   "date": "2026-12-15",
+   "value": 1321.5,
+   "prev_date": "2026-12-14",
+   "prev_value": 1331.5
+  },
+  "fx_jpy": {
+   "name": "원/100엔 환율",
+   "item": "매매기준율",
+   "unit": "원",
+   "date": "2026-12-15",
+   "value": 816.57,
+   "prev_date": "2026-12-14",
+   "prev_value": 824.82
+  }
+ }
+}
