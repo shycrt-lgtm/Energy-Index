@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 12:53",
+ "updated": "2026-12-16 18:40",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -71,5 +71,7 @@
    "prev_value": 816.57
   }
  },
- "errors": {}
+ "errors": {
+  "배출권": "URLError: <urlopen error timed out>"
+ }
 }
