@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 17:45",
+ "updated": "2026-12-18 20:35",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -38,10 +38,10 @@
    "name": "배출권(KAU)",
    "item": "KAU26",
    "unit": "원/톤",
-   "date": "2026-12-16",
-   "value": 29950.0,
-   "prev_date": "2026-12-15",
-   "prev_value": 30050.0
+   "date": "2026-12-17",
+   "value": 30100.0,
+   "prev_date": "2026-12-16",
+   "prev_value": 29950.0
   },
   "rec": {
    "name": "REC",
