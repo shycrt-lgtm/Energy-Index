@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-18 00:19",
+ "updated": "2026-12-18 09:56",
  "items": {
   "jkm": {
    "name": "JKM LNG",
    "unit": "USD/MMBtu",
-   "date": "2026-12-16",
-   "value": 20.26,
-   "prev_date": "2026-12-15",
-   "prev_value": 21.54,
+   "date": "2026-12-17",
+   "value": 20.93,
+   "prev_date": "2026-12-16",
+   "prev_value": 20.26,
    "basis": "trade"
   },
   "dubai": {
    "name": "두바이유",
    "unit": "$/bbl",
-   "date": "2026-12-16",
-   "value": 78.99,
-   "prev_date": "2026-12-15",
-   "prev_value": 79.09
+   "date": "2026-12-17",
+   "value": 82.73,
+   "prev_date": "2026-12-16",
+   "prev_value": 78.99
   },
   "brent": {
    "name": "브렌트유",
    "unit": "$/bbl",
-   "date": "2026-12-16",
-   "value": 86.18,
-   "prev_date": "2026-12-15",
-   "prev_value": 83.17
+   "date": "2026-12-17",
+   "value": 89.66,
+   "prev_date": "2026-12-16",
+   "prev_value": 86.18
   },
   "wti": {
    "name": "WTI",
    "unit": "$/bbl",
-   "date": "2026-12-16",
-   "value": 78.34,
-   "prev_date": "2026-12-15",
-   "prev_value": 76.08
+   "date": "2026-12-17",
+   "value": 81.51,
+   "prev_date": "2026-12-16",
+   "prev_value": 78.34
   },
   "kau": {
    "name": "배출권(KAU)",
@@ -47,28 +47,28 @@
    "name": "REC",
    "item": "평균가",
    "unit": "원/REC",
-   "date": "2026-12-15",
-   "value": 69326.0,
-   "prev_date": "2026-12-10",
-   "prev_value": 69449.0
+   "date": "2026-12-17",
+   "value": 69066.0,
+   "prev_date": "2026-12-15",
+   "prev_value": 69326.0
   },
   "fx": {
    "name": "원/달러 환율",
-   "item": "ECB 기준",
+   "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-16",
-   "value": 1351.5,
-   "prev_date": "2026-12-15",
-   "prev_value": 1341.55
+   "date": "2026-12-17",
+   "value": 1350.8,
+   "prev_date": "2026-12-16",
+   "prev_value": 1335.7
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
-   "item": "ECB 기준",
+   "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-16",
-   "value": 834.2077649527807,
-   "prev_date": "2026-12-15",
-   "prev_value": 827.9128610219699
+   "date": "2026-12-17",
+   "value": 832.75,
+   "prev_date": "2026-12-16",
+   "prev_value": 825.58
   }
  },
  "errors": {}
