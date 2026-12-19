@@ -1,38 +1,38 @@
 {
- "updated": "2026-12-19 00:14",
+ "updated": "2026-12-19 09:53",
  "items": {
   "jkm": {
    "name": "JKM LNG",
    "unit": "USD/MMBtu",
-   "date": "2026-12-17",
-   "value": 20.93,
-   "prev_date": "2026-12-16",
-   "prev_value": 20.26,
+   "date": "2026-12-18",
+   "value": 21.31,
+   "prev_date": "2026-12-17",
+   "prev_value": 20.93,
    "basis": "trade"
   },
   "dubai": {
    "name": "두바이유",
    "unit": "$/bbl",
-   "date": "2026-12-17",
-   "value": 82.73,
-   "prev_date": "2026-12-16",
-   "prev_value": 78.99
+   "date": "2026-12-18",
+   "value": 83.71,
+   "prev_date": "2026-12-17",
+   "prev_value": 82.73
   },
   "brent": {
    "name": "브렌트유",
    "unit": "$/bbl",
-   "date": "2026-12-17",
-   "value": 89.66,
-   "prev_date": "2026-12-16",
-   "prev_value": 86.18
+   "date": "2026-12-18",
+   "value": 90.02,
+   "prev_date": "2026-12-17",
+   "prev_value": 89.66
   },
   "wti": {
    "name": "WTI",
    "unit": "$/bbl",
-   "date": "2026-12-17",
-   "value": 81.51,
-   "prev_date": "2026-12-16",
-   "prev_value": 78.34
+   "date": "2026-12-18",
+   "value": 81.25,
+   "prev_date": "2026-12-17",
+   "prev_value": 81.51
   },
   "kau": {
    "name": "배출권(KAU)",
