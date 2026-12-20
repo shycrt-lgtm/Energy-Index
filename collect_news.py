@@ -56,6 +56,9 @@ BLOCKED_SOURCES = ["베트남", "vietnam", "viet nam", "vnexpress", "vov", "viet
                    "indexbox", "index box", "researchandmarkets", "research and markets", "marketsandmarkets", "markets and markets",
                    "grand view research", "mordor intelligence", "fortune business insights", "allied market research", "imarc",
                    "precedence research", "straits research", "verified market", "reportlinker", "business research insights",
+                   # 해외 한인(교민) 매체: 현지 소식이라 국내 에너지시장과 무관
+                   "seattlen", "시애틀", "뉴스넷", "미주", "밴쿠버", "vancouver", "토론토", "뉴욕", "애틀랜타", "시카고", "재팬코리아",
+                   "한호일보", "호주한국", "교민", "동포", "한인", "koreadaily", "korea daily",
                    "헬로디디", "hellodd", "entv", "버핏연구소", "market research", "marketresearch", "research report", "openpr", "einpresswire", "ein presswire", "globenewswire", "prnewswire", "pr newswire", "businesswire", "business wire"]
 # ▲▲ ----------------------------------------------------------------------- ▲▲
 
