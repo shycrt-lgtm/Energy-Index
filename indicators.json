@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 10:42",
+ "updated": "2026-12-24 15:38",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -54,22 +54,24 @@
   },
   "fx": {
    "name": "원/달러 환율",
-   "item": "매매기준율",
+   "item": "ECB 기준",
    "unit": "원",
-   "date": "2026-12-24",
-   "value": 1338.2,
-   "prev_date": "2026-12-23",
-   "prev_value": 1337.6
+   "date": "2026-12-23",
+   "value": 1338.7,
+   "prev_date": "2026-12-22",
+   "prev_value": 1338.88
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
-   "item": "매매기준율",
+   "item": "ECB 기준",
    "unit": "원",
-   "date": "2026-12-24",
-   "value": 826.79,
-   "prev_date": "2026-12-23",
-   "prev_value": 827.62
+   "date": "2026-12-23",
+   "value": 827.584075173096,
+   "prev_date": "2026-12-22",
+   "prev_value": 828.1048985650668
   }
  },
- "errors": {}
+ "errors": {
+  "REC": "RemoteDisconnected: Remote end closed connection without response"
+ }
 }
