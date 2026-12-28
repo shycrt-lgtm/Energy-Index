@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 00:37",
+ "updated": "2026-12-28 10:34",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -56,19 +56,19 @@
    "name": "원/달러 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-24",
-   "value": 1338.2,
-   "prev_date": "2026-12-23",
-   "prev_value": 1337.6
+   "date": "2026-12-28",
+   "value": 1335.4,
+   "prev_date": "2026-12-24",
+   "prev_value": 1338.2
   },
   "fx_jpy": {
    "name": "원/100엔 환율",
    "item": "매매기준율",
    "unit": "원",
-   "date": "2026-12-24",
-   "value": 826.79,
-   "prev_date": "2026-12-23",
-   "prev_value": 827.62
+   "date": "2026-12-28",
+   "value": 824.5,
+   "prev_date": "2026-12-24",
+   "prev_value": 826.79
   }
  },
  "errors": {
