@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 22:59",
+ "updated": "2026-12-30 01:44",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -44,11 +44,11 @@
    "prev_value": 32950.0
   },
   "rec": {
-   "name": "REC(육지)",
+   "name": "REC",
    "item": "평균가",
    "unit": "원/REC",
    "date": "2026-12-24",
-   "value": 63166.0,
+   "value": 63135.0,
    "prev_date": "2026-12-22",
    "prev_value": 67579.0
   },
@@ -71,8 +71,5 @@
    "prev_value": 824.5
   }
  },
- "errors": {
-  "배출권": "URLError: <urlopen error timed out>",
-  "REC": "URLError: <urlopen error timed out>"
- }
+ "errors": {}
 }
