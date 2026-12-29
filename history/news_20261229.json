@@ -1,20 +1,6 @@
 {
- "updated": "2026-12-29 08:28",
+ "updated": "2026-12-29 13:19",
  "items": [
-  {
-   "title": "해줌, 실시간 출력제어 확인 VPP플랫폼으로 개편",
-   "source": "이투뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MYm1HVF9pcWc0d211QzhBYzVtMzZjOUMtd2FJci16cjJueWhsN2E4bGxRZGJkbWNROTAzbnhKU1Z2NzBta1dmWURPR2xiUjZFQzk3a3ozeXJ3dUkwZk9iZnN5aWJXdVnSAWtBVV95cUxQV0tIeWJhU2hyY0VEWnp1bkVyX3JJcnlMejRUMWhaSzRjR1AyOTBpNkoyTnI0bldlemZFR1kxQTQ1Y0poMlp3dXdCR1NqRWR5a3hJNmJONlByVEFRcUlDem9obTFmU2JYRUNRWQ?oc=5",
-   "pub": "2026-12-28 10:23",
-   "more": 4
-  },
-  {
-   "title": "산업부 '2027년 K-수출스타 500' 참여기업 모집",
-   "source": "이투뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QVEJyLWp0aGhQam9rT2FSQ3N0dFlUbjh5bmlhRXNFUHlSMVg3M0QzZVMwVnU5cEVNZnliT0lVOC1ReXJCOFRWajRlZUl6YnpJOEtBeG12aDdkNDg2ZXd5Z1hkVXJyRjDSAWtBVV95cUxOMGl6MEtaYm5wQjlRaVJVU0txZkZsRWF3THU5bnVrRnloN3c3dGdzYTlRTlcwTnJPby1ObXZmc3ZwU3R6ay1FYzFKa1J2OHZWakpNdEpKZi1Xd3hGLUFqcFFQekZ6MUxTNUZCbw?oc=5",
-   "pub": "2026-12-28 09:18",
-   "more": 0
-  },
   {
    "title": "[단독] 재생E 입찰제 내년 7월 육지 도입…전력시장 개편 일정 윤곽",
    "source": "에너지경제신문",
@@ -23,39 +9,53 @@
    "more": 1
   },
   {
+   "title": "반도체 전력 공급부터 태양광 100GW까지…기후부 조직 대수술",
+   "source": "전기신문",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SXzN6WGoxTlBxbG9RaDRaQ2cxSnBlT0dBNlZpbklqZThGYzFIRWhQbVBHakVQOGVEZWFRWjIyTExuaGJZSDRHYmhYM05zdXNWeU9PemNSQ1pKcU8weEt5cGFxRFhZSWVCNWM2bNIBcEFVX3lxTE1HSm1hVUpQc2pvN1Q1T0ZxUU1oMjJOMnZIdjFoMDRxT3IzRldTM04tMi0tTFZGZW16RENacWRlanZfdXowczFSNFVLMndQcDRRempZeXNsODlDQkZKOEFsQVRPWGxXdG5mX0QwQnhUZEo?oc=5",
+   "pub": "2026-12-29 12:46",
+   "more": 0
+  },
+  {
+   "title": "가스가격 반등에 한파·폭설까지…내년 1월 전력시장 고비",
+   "source": "기후에너지데이터뱅크",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wMDlGU2N0VTQ4YXlSMGhBT0VhQlVrdXhTQ0FZNG1iOGRXaW9qdWVOYWF2TGxZTURQdG1DRGU1TkczdzZicHdDWXBZMnhubXVQYnNvQXJIem9kVzAtUFE?oc=5",
+   "pub": "2026-12-29 13:10",
+   "more": 0
+  },
+  {
+   "title": "기후부, 메가프로젝트 전력 전담과·태양광추진단 신설…56명 증원",
+   "source": "뉴시스",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxY1drV1Qza3ZVa3pxQUlNUDJBM0llUUZfOVpoVTZ6SXpjX3BaVHFpWWNKQjR1NzRya1duVmg2alBYLXh2cm82VXY4V2p2VUNiMFRXeVUwVU16SUllcmpXeNIBeEFVX3lxTFBjYVdDLXZSWE55X1hOUjdTc1RfUy1JTVR0MktSQVVHcWpXdHJlTV9vVi1Pb251XzNyZ05QQ2hKcG0yVS1LblU2cGFFZ0xlcXhqbUFfQUlKNTVJeW54VEJjSlljWEdzNFlab3A4LWRPUzh2S0lEaWZqaw?oc=5",
+   "pub": "2026-12-29 12:25",
+   "more": 0
+  },
+  {
+   "title": "[In터뷰] 태양광, 지구 넘어 우주로… 솔랩, 우주 전력시장에 도전하다",
+   "source": "인더스트리뉴스",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9IUjN3V3JGbzY1RUQyWkp4Q3YwUW13SjdkQ19CWG9CamVtME9HaDY3MlVFOXp6R3o0NGhNMHhOWjRqbDdVRWZCaHNiWFRnVTdPV1pnRW5QUUFaSVBGNDlxbTN4TkQ4LWI2RFc0bk1OdzNWQQ?oc=5",
+   "pub": "2026-12-29 10:24",
+   "more": 0
+  },
+  {
+   "title": "IBK기업은행, 한화솔루션 전력대금 정산 시스템 제공…재생에너지 금융 지원",
+   "source": "글로벌이코노믹",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMTdJQ1U1Ny1aSzc2NFl2bTl3OEVIV3JyZGRuZGtDdjl3cGQ0eU5meE5QZEZLaXBTQ2REWEhablowTmk4cnVjYlVCUVpnbk5IZFlXVjJiYk4xMlhFVnM5cnphb2UwbTU0ZVBrYzNJTXJHWFJIMnM5ckttemNnbVNXaG1kQQ?oc=5",
+   "pub": "2026-12-29 10:18",
+   "more": 4
+  },
+  {
+   "title": "SK하이닉스, 첫 태양광 PPA 2년 만에 해지…탑선 매각 추진 여파 [비즈360]",
+   "source": "헤럴드경제",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB2VDUwYVc4T1AzSll5alFRT1hSVWVPbVRva1ZXZ1pKOFNmcUEwSFRsY2JGVFJsLXBQT0VFRTBxdUcwWU9uTDJ4TGRsQld6OHVhRmxrX21R?oc=5",
+   "pub": "2026-12-29 09:41",
+   "more": 1
+  },
+  {
    "title": "재생에너지 계약시장 도입 앞서…정부, 발전원별 가격 산정 착수",
    "source": "뉴시스",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHOUhGRUtfSmdHc05CZlZaeWRaWGxKSWozODVGenFlRGRHbnpoOHdaSXlwWjdoNGRKZWsxV2tuSDY1YnpNMnUzUGhDcXliZEZrWWF6QlZUazJrRmJmcktWdtIBeEFVX3lxTFBMMmpETjZrVVVObDhKZmdIQ1hlQTNjZkUtY0tXU2g4WnR5WW9qVUtvb0RxUUNCWFVzTUJhY19YdUt3cHphS1JTQ09aLV83QXdJMXcwWEhFbjdET3pSS2czUjl4aXNUZ0xYTmc3bGhtTmFHTllPclIzbA?oc=5",
    "pub": "2026-12-29 06:00",
-   "more": 0
-  },
-  {
-   "title": "美 AI 전력시장 뚫는 HD현대·두산···엔시날서 성장판 넓힌다",
-   "source": "뉴스웨이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9mZ0hjQmE3eE9IRVRPeFhxeHJ6TU5udkUxeHljVDFYUGhPLUZSclJrdm1UNEtvNVlKLWtxYmhIZVpOQ1ZnRTNPZ3duRWtKT0RsN01Nc0NwVWJUaXRKSXY5TGVxZmpLcHZl?oc=5",
-   "pub": "2026-12-29 05:48",
-   "more": 0
-  },
-  {
-   "title": "대통령은 태양광 발전 확대 주문, 장성군은 여전히 규제 중심",
-   "source": "주간장성신문",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCYV9sV0Y2OERRZ21tX0l0TTZMODhhUXlyNFE0ZnpNRW1EcVlsNkp0TVYzRDNPZkFrVHR3Yk1GRm8tMEpkRXkyUUlWWHNrTGxtWDM4OHBrcUhXNElVYV9OYXFnLVV0SnVobXdR?oc=5",
-   "pub": "2026-12-28 21:25",
-   "more": 0
-  },
-  {
-   "title": "정부, 에너지저장장치 보안 강화 추진…전력망 안정성 확보",
-   "source": "얼리어답터뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1USFpDb2NEMDdnb2xIeTlGM3BNSDZ1aDZpZXR0aVJDVFRJMjFIcTZzS0FZTklmUC1wejdkMVBoTGJLb2RwMTNyNDVB?oc=5",
-   "pub": "2026-12-28 15:00",
-   "more": 0
-  },
-  {
-   "title": "인천 부평구, 신재생에너지 보급 확대…전기요금 절감·탄소중립 실현",
-   "source": "로컬세계",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQRlhLRmFCU3R0Q1d2YXltRUgyZHdhbncyUGNmWFVMUmxEanliSzBDaEhZWE5sMHd2LTVzQ3JSaHVKazhaMzlyT2h4RzNDMHU3eVlmRG9TTEF6VDTSAVtBVV95cUxQUEZYS0ZhQlN0dENXdmF5bUVIMmR3YW53MlBjZlhVTFJsRGp5YkswQ2hIWVhObDB3di01c0NyUmh1Sms4WjM5ck9oeEczQzB1N3lZZkRvU0xBelQ0?oc=5",
-   "pub": "2026-12-28 14:28",
-   "more": 0
+   "more": 1
   },
   {
    "title": "EU, 그린수소 전력 규제 5년 연기 추진…태양광·풍력 발전 시간에 맞춰 생산 땐 비용 14%↑",
@@ -72,18 +72,18 @@
    "more": 0
   },
   {
-   "title": "현대엔지니어링, SNT에너지서 용인 열병합발전소 핵심설비 확보",
-   "source": "토요경제",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tOERMbk5XcEFxVm5KVExNWXJCckhfak1zNnhOQUo5eldtU08waDlFYjk4dDQ1Ykc5eHdpMElEN0dlamk2VkRRMXQ0bFlUVVRNY2o4SWM1SzhHSlRxYW1lY9IBb0FVX3lxTFBIejRiT0JhOVhxOF8xZ0E2bURjM1hyeERTajdDRmRiX3RHZlMydHBXdmo0R1VfNWlBRENzQnhwMWtBbUVGTTkzWi1ZVmhBUXNDVFBsX1ItSWJqWFhMTTdkTGt3azREdjBDYjBkZzRraw?oc=5",
-   "pub": "2026-12-28 10:49",
-   "more": 1
+   "title": "LS일렉트릭, 블룸에너지와 누적 수주 5억달러…북미 AI 전력시장 공략 속도",
+   "source": "더트래커",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0taWxYdmtYSVFFaGpsbmE4bGo4SE1WSDBQSHE1dkxqbUpHNUNrQ2xZTUZ1QWNaaUVLY3cwakdpV2pndThyYl9CNjNQWkc4ZXV3eDBkZUwxRFI?oc=5",
+   "pub": "2026-12-28 11:37",
+   "more": 0
   },
   {
-   "title": "남부발전, 고속도로 경사면 19곳 활용 태양광 11MW 설치",
-   "source": "이투뉴스",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaRWM0blowejBDc2wzZEVDUEFmWHVBWkxKejYzNFdVcjJLSUd1TFRudU5icHBkN2ZsdzRvS2tScWIxZ2VNZHNDRnZOajlhMVNCbVZOTHJpQThnQU92VlFZRnZNYWoycEVB0gFrQVVfeXFMT25QS2d3RWhVaHBZMHo1ZElvTXhKbjlVZlhGUllyaC1NbE5rdFlzdFVSTk02MG41aHJ4bld1UWJZTHFTWS1NQWFvU2dBSHpvRmxucVJfeWFPdlNYTWQyNUN4Mmxqb0tRaWY5TkU?oc=5",
-   "pub": "2026-12-28 10:50",
-   "more": 1
+   "title": "현대엔지니어링, SNT에너지서 용인 열병합발전소 핵심설비 확보",
+   "source": "토요경제",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Ca2JvWTI0UjZhWmUzMk1ObU96UHh1bXdvTkFhR0U4TVdWLTVVVk0xYTFsRE4zUzV6dVBEZ3MtZXdtNmtJN2hZZm1vODBWTDFkNGFjMUpOZ2FiaG1BeW9aUFkydFJzSTJvX0ZxZktNWl_SAXBBVV95cUxOQmtib1kyNFI2YVplMzJNTm1PelB4dW13b05BYUdFOE1XVi01VVZNMWExbEROM1M1enVQRGdzLWV3bTZrSTdoWWZtbzgwVkwxZDRhYzFKTmdhYmhtQXlvWlBZMnRSc0kyb19GcWZLTVpf?oc=5",
+   "pub": "2026-12-28 10:49",
+   "more": 2
   },
   {
    "title": "친환경 선박 급증… ‘바다 위 충전소’ LNG 벙커링선 뜬다",
@@ -100,10 +100,10 @@
    "more": 0
   },
   {
-   "title": "태양광과 풍력 발전수익을 국민에게…재생E 토큰증권 도입 제안",
-   "source": "ESG경제",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xRW1Mb21EeS1jTzVnaFpFdU4wVkozTWFWR3FnNGN6THMxVmdhb1U5dzd4QXJrVTJrS1p5RS1tYVotMnR4SllDUzhVR3JwSF8xcXhHbktnUTRMaUZQRndlY0szWGlZbHVITlFpNA?oc=5",
-   "pub": "2026-12-28 16:45",
+   "title": "“독일에 풍력과 태양광의 신뢰성을 물어보라”… 탈원전은 탄소중립의 모범인가, 반면교사인가",
+   "source": "독립신문",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5VZkVENlN1M2U0VENTN1JGR3JlNENFUlYtb3dQQTdmRXIzT1JzQkFURWMxSENSNFQtT1dpaHVBWi1QRFpIWDkyS2N0VnFvRWU2bG5TUmNWd1Bkek91UmY5S0wxdWt5dVJSd2VR?oc=5",
+   "pub": "2026-12-29 09:17",
    "more": 0
   }
  ]
