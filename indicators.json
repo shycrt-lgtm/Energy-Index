@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 22:27",
+ "updated": "2027-01-01 01:40",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -44,11 +44,11 @@
    "prev_value": 33100.0
   },
   "rec": {
-   "name": "REC(육지)",
+   "name": "REC",
    "item": "평균가",
    "unit": "원/REC",
    "date": "2026-12-29",
-   "value": 59225.0,
+   "value": 59463.0,
    "prev_date": "2026-12-24",
    "prev_value": 63166.0
   },
@@ -71,7 +71,5 @@
    "prev_value": 819.08
   }
  },
- "errors": {
-  "REC": "RemoteDisconnected: Remote end closed connection without response"
- }
+ "errors": {}
 }
