@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 18:48",
+ "updated": "2026-12-31 22:27",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -71,5 +71,7 @@
    "prev_value": 819.08
   }
  },
- "errors": {}
+ "errors": {
+  "REC": "RemoteDisconnected: Remote end closed connection without response"
+ }
 }
