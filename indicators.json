@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 10:57",
+ "updated": "2026-12-31 16:09",
  "items": {
   "jkm": {
    "name": "JKM LNG",
@@ -72,7 +72,6 @@
   }
  },
  "errors": {
-  "배출권": "URLError: <urlopen error timed out>",
-  "REC": "URLError: <urlopen error timed out>"
+  "REC": "RemoteDisconnected: Remote end closed connection without response"
  }
 }
